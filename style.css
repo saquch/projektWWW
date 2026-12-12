@@ -278,8 +278,6 @@ nav > .nav-list {
   color: var(--bialy);
 }
 
-
-
 /*opinie */
 .reviews-grid {
   display: grid;
@@ -320,4 +318,74 @@ nav > .nav-list {
 
 .site-footer p {
   margin: 5px 0;
+}
+
+/* przycisk rezerwuj */
+.btn-primary {
+  --bs-btn-bg: var(--granatowy);
+  --bs-btn-border-color: var(--granatowy);
+  --bs-btn-hover-bg: var(--pomarancz-ciemny);
+  --bs-btn-hover-border-color: var(--pomarancz-ciemny);
+  --bs-btn-active-bg: var(--pomarancz-ciemny);
+  --bs-btn-active-border-color: var(--pomarancz-ciemny);
+  --bs-btn-focus-shadow-rgb: 13, 59, 102;
+}
+
+/* przycisk wroc na strone główną */
+.text-center > a {
+  color: var(--granatowy);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.text-center > a:hover {
+  color: var(--pomarancz-ciemny);
+}
+
+/* dostosowanie pod telefony i tablety */
+@media (max-width: 992px) {
+  .offers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav > .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .features-row {
+    flex-direction: column;
+  }
+
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-badge {
+    display: none;
+  }
+  .hero-section {
+    padding: 80px 0;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
 }
